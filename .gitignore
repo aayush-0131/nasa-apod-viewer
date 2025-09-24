@@ -1,0 +1,18 @@
+# Mac OSX
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs (WebStorm, etc.)
+.idea/
+
+# Log files
+*.log
+npm-debug.log*
+
+# Dependency directories
+node_modules/
